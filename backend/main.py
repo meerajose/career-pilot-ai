@@ -5,6 +5,9 @@ from typing import List, Optional
 import os
 from dotenv import load_dotenv
 
+# Apply security patch to disable anyio.to_process (addresses pickle vulnerability)
+import secure_anyio_patch
+
 # Load environment variables
 load_dotenv()
 

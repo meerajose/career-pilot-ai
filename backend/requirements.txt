@@ -2,4 +2,6 @@ fastapi==0.104.1
 uvicorn[standard]==0.24.0
 pydantic==2.5.0
 python-multipart==0.0.18
-python-dotenv==1.0.0 
+python-dotenv==1.0.0
+# Security: Pin anyio version and disable to_process module (pickle vulnerability)
+anyio==3.7.1 
